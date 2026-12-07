@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: BeastTokens
+  structure:
+    - type: space
+      key: beasttokens
+      title: BeastTokens
+      path: beasttokens
+      default: true
+      content:
+        directory: ./docs/gitbook
+        language: en
